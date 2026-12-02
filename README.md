@@ -1,199 +1,325 @@
-<!-- ╔══════════════════════════════════════════════════════════╗ -->
-<!-- ║  STEPHANNY_ARAUJO.exe  //  ICE SKIN  //  README v2.0     ║ -->
-<!-- ╚══════════════════════════════════════════════════════════╝ -->
+
+<!-- ========================================================= -->
+<!-- STEPHANNY ARAUJO | Y2K CYBER-RETRO DATA PROFILE            -->
+<!-- README PROFILE - GITHUB                                   -->
+<!-- ========================================================= -->
+
+<!-- ===================== HERO SECTION ====================== -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:A9C4EB,50:3B7DDD,100:0B2A5B&height=220&section=header&text=STEPHANNY%20ARAÚJO&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=%5B%20DATA%20ANALYTICS%20%2F%2F%20DATA%20SCIENCE%20%5D&descSize=18&descAlignY=60&animation=fadeIn" width="100%" alt="Banner Stephanny Araújo"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:0A192F,35:123B65,70:00A9D6,100:B8E8F5&text=STEPHANNY%20ARAUJO&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=DATA%20ANALYTICS%20%7C%20DATA%20SCIENCE&descSize=15&descAlignY=60&animation=fadeIn" />
 
-<a href="https://github.com/[MEU_USUARIO_GITHUB]">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=900&color=3B7DDD&background=FFFFFF00&center=true&vCenter=true&multiline=false&width=640&height=50&lines=Initializing+Stephanny_Araujo_Data_System.exe...;Loading+skin%3A+ICE.wsz...;Loading+modules%3A+Excel+%7C+Power+BI+%7C+Power+Query...;Loading+modules%3A+Python+%7C+SQL+%7C+JSON...;Now+playing%3A+Data+Analytics+%3E%3E+Data+Science_" alt="Typing SVG"/>
-</a>
+<br>
 
-<br/>
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=500&size=15&duration=3000&pause=1000&color=00F0FF&center=true&vCenter=true&width=650&lines=Initializing+Stephanny_Araujo_Data_System.exe...;Loading+Data+Analytics+Modules...;Connecting+to+the+Data+Universe...;System+Ready.+Welcome+to+my+Profile!" />
 
-<img src="https://img.shields.io/badge/SYSTEM-ONLINE-3B7DDD?style=for-the-badge&labelColor=1B3A7A" alt="System Online"/>
-<img src="https://img.shields.io/badge/OS-CIENCIA_DA_COMPUTACAO-5B8DEF?style=for-the-badge&labelColor=1B3A7A" alt="OS"/>
-<img src="https://img.shields.io/badge/BUILD-4%C2%BA_SEMESTRE-8FB3E8?style=for-the-badge&labelColor=1B3A7A" alt="Build"/>
+<br>
 
-<br/><br/>
+<img src="https://img.shields.io/badge/SYSTEM-ONLINE-00FF66?style=for-the-badge&logo=windows&logoColor=white" />
+<img src="https://img.shields.io/badge/PROFILE-DATA_ANALYST-00A9D6?style=for-the-badge&logo=databricks&logoColor=white" />
+<img src="https://img.shields.io/badge/STATUS-LEARNING-8B7BFF?style=for-the-badge&logo=github&logoColor=white" />
 
-<a href="#specs"><kbd>File</kbd></a>
-<a href="#stack"><kbd>Edit</kbd></a>
-<a href="#projects"><kbd>View</kbd></a>
-<a href="#stats"><kbd>Window</kbd></a>
-<a href="#contact"><kbd>Help</kbd></a>
+<br><br>
+
+`[ C:\STEPHANNY\DATA_SYSTEM > ACCESS GRANTED ]`
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:EAF1FB,50:5B8DEF,100:EAF1FB&height=4" width="100%" alt="divider"/>
+---
+
+<!-- ===================== SYSTEM SPECS ====================== -->
 
 <div align="center">
 
-```text
-╔═[ STEPHANNY_ARAUJO.exe - Data Player ]═══════════[_][□][X]
-║
-║   NOW PLAYING: Data Analytics >> Data Science
-║
-║   4º SEM  ▬▬▬▬▬▬▬▬▬▬◆▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬  GRAD
-║
-║   [|<]  [<<]  [ > ]  [>>]  [>|]        VOL ▂▃▄▅▆▇
-╚═══════════════════════════════════════════════════════════
-```
+## ░▒▓ SYSTEM SPECIFICATIONS ▓▒░
+### ABOUT_ME.exe
 
 </div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:EAF1FB,50:5B8DEF,100:EAF1FB&height=4" width="100%" alt="divider"/>
-
-## <a id="specs"></a><img src="https://api.iconify.design/pixelarticons/monitor.svg?color=%233B7DDD" width="28" height="28" align="absmiddle" alt=""/> System Properties
-
-```text
-┌─[ System Properties ]───────────────────────────────[?][X]
-│  General    Computer    Experience
-│  ────────────────────────────────────────────────────────
-│
-│  System:
-│      Stephanny_OS 4.0
-│      Ciência da Computação (4º semestre)
-│
-│  Registered to:
-│      Stephanny Araújo
-│      Foco: Data Analytics & Data Science
-│
-│  Experience:
-│      > Demandas reais de dados no ambiente de trabalho
-│      > Tratamento e ETL de bases (Power Query)
-│      > Dashboards e relatórios (Power BI / Excel)
-│      > Consultas e modelagem (SQL) + análises em Python
-│      > Projetos próprios de dados
-│
-└──────────────────────────────────────────────────────────
-```
-
-> <img src="https://api.iconify.design/pixelarticons/save.svg?color=%235B8DEF" width="18" height="18" align="absmiddle" alt=""/> **Resumo:** Unindo a base teórica da Ciência da Computação com a prática diária no trabalho, transformo dados brutos em informação clara para apoiar decisões de negócio.
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:EAF1FB,50:5B8DEF,100:EAF1FB&height=4" width="100%" alt="divider"/>
-
-## <a id="stack"></a><img src="https://api.iconify.design/pixelarticons/sliders.svg?color=%233B7DDD" width="28" height="28" align="absmiddle" alt=""/> Equalizer — Tech Stack
-
-```text
-┌─[ EQUALIZER.exe ]─────────────────────────────[ON][AUTO]
-│
-│  EXCEL         ███████████████████░   ADVANCED
-│  POWER BI      ███████████████████░   ADVANCED
-│  POWER QUERY   ██████████████████░░   ADVANCED
-│  PYTHON        ████████████████░░░░   INTERM > ADV
-│  SQL           ████████████████░░░░   INTERM > ADV
-│  JSON          ██████████░░░░░░░░░░   SUPPORT
-│  JAVASCRIPT    ███████░░░░░░░░░░░░░   BASIC
-│
-└──────────────────────────────────────────────────────────
-```
-
-**Core Data & BI** &nbsp;`ADVANCED`
-
-<img src="https://img.shields.io/badge/Excel-3B7DDD?style=for-the-badge&labelColor=1B3A7A" alt="Excel"/>
-<img src="https://img.shields.io/badge/Power_BI-3B7DDD?style=for-the-badge&logo=powerbi&logoColor=FFFFFF&labelColor=1B3A7A" alt="Power BI"/>
-<img src="https://img.shields.io/badge/Power_Query_(ETL)-3B7DDD?style=for-the-badge&labelColor=1B3A7A" alt="Power Query"/>
-
-**Linguagens & Querying** &nbsp;`INTERMEDIATE → ADVANCED`
-
-<img src="https://img.shields.io/badge/Python-5B8DEF?style=for-the-badge&logo=python&logoColor=FFFFFF&labelColor=1B3A7A" alt="Python"/>
-<img src="https://img.shields.io/badge/SQL-5B8DEF?style=for-the-badge&labelColor=1B3A7A" alt="SQL"/>
-<img src="https://img.shields.io/badge/Pandas-5B8DEF?style=for-the-badge&logo=pandas&logoColor=FFFFFF&labelColor=1B3A7A" alt="Pandas"/>
-
-**Web & Formatos** &nbsp;`SUPPORT / BASIC`
-
-<img src="https://img.shields.io/badge/JSON-8FB3E8?style=for-the-badge&logo=json&logoColor=0B2A5B&labelColor=1B3A7A" alt="JSON"/>
-<img src="https://img.shields.io/badge/JavaScript_(Básico)-8FB3E8?style=for-the-badge&logo=javascript&logoColor=0B2A5B&labelColor=1B3A7A" alt="JavaScript"/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:EAF1FB,50:5B8DEF,100:EAF1FB&height=4" width="100%" alt="divider"/>
-
-## <a id="projects"></a><img src="https://api.iconify.design/pixelarticons/folder.svg?color=%233B7DDD" width="28" height="28" align="absmiddle" alt=""/> Playlist — Featured Data Modules
-
-> Substitua cada `[LINK_DO_REPO]` e os textos entre colchetes pelos seus projetos reais.
 
 <table align="center" width="100%">
-  <tr>
-    <th align="center" width="8%">#</th>
-    <th align="left" width="22%">TRACK</th>
-    <th align="left" width="32%">PROBLEMA DE NEGÓCIO</th>
-    <th align="left" width="22%">STACK</th>
-    <th align="center" width="16%">PLAY</th>
-  </tr>
-  <tr>
-    <td align="center"><img src="https://api.iconify.design/pixelarticons/chart-bar.svg?color=%233B7DDD" width="28" height="28" alt=""/><br/>01</td>
-    <td><b>[Nome do Projeto Power BI]</b></td>
-    <td><sub>[Descreva o problema que o dashboard resolve]<br/><b>Resultado:</b> [Ex.: redução de tempo de análise]</sub></td>
-    <td>
-      <img src="https://img.shields.io/badge/Power_BI-3B7DDD?style=flat-square&logo=powerbi&logoColor=FFFFFF&labelColor=1B3A7A" alt="Power BI"/>
-      <img src="https://img.shields.io/badge/Power_Query-3B7DDD?style=flat-square&labelColor=1B3A7A" alt="Power Query"/>
-    </td>
-    <td align="center"><a href="[LINK_DO_REPO]"><img src="https://img.shields.io/badge/▶_PLAY-3B7DDD?style=for-the-badge&labelColor=1B3A7A" alt="Abrir"/></a></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="https://api.iconify.design/pixelarticons/code.svg?color=%235B8DEF" width="28" height="28" alt=""/><br/>02</td>
-    <td><b>[Nome do Projeto Python]</b></td>
-    <td><sub>[Descreva a análise ou automação realizada]<br/><b>Resultado:</b> [Ex.: insights encontrados]</sub></td>
-    <td>
-      <img src="https://img.shields.io/badge/Python-5B8DEF?style=flat-square&logo=python&logoColor=FFFFFF&labelColor=1B3A7A" alt="Python"/>
-      <img src="https://img.shields.io/badge/Pandas-5B8DEF?style=flat-square&logo=pandas&logoColor=FFFFFF&labelColor=1B3A7A" alt="Pandas"/>
-    </td>
-    <td align="center"><a href="[LINK_DO_REPO]"><img src="https://img.shields.io/badge/▶_PLAY-5B8DEF?style=for-the-badge&labelColor=1B3A7A" alt="Abrir"/></a></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="https://api.iconify.design/pixelarticons/server.svg?color=%238FB3E8" width="28" height="28" alt=""/><br/>03</td>
-    <td><b>[Nome do Projeto SQL]</b></td>
-    <td><sub>[Descreva as consultas/modelagem criadas]<br/><b>Resultado:</b> [Ex.: base estruturada para BI]</sub></td>
-    <td>
-      <img src="https://img.shields.io/badge/SQL-8FB3E8?style=flat-square&labelColor=1B3A7A" alt="SQL"/>
-      <img src="https://img.shields.io/badge/Modelagem-8FB3E8?style=flat-square&labelColor=1B3A7A" alt="Modelagem"/>
-    </td>
-    <td align="center"><a href="[LINK_DO_REPO]"><img src="https://img.shields.io/badge/▶_PLAY-8FB3E8?style=for-the-badge&labelColor=1B3A7A" alt="Abrir"/></a></td>
-  </tr>
-</table>
+<tr>
+<td width="50%" valign="top">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:EAF1FB,50:5B8DEF,100:EAF1FB&height=4" width="100%" alt="divider"/>
+###  USER INFORMATION
 
-## <a id="stats"></a><img src="https://api.iconify.design/pixelarticons/analytics.svg?color=%233B7DDD" width="28" height="28" align="absmiddle" alt=""/> Visualizer — GitHub Metrics
+```ini
+[USER_PROFILE]
 
-> **AVISO:** antes de publicar, substitua **`[MEU_USUARIO_GITHUB]`** pelo seu nome de usuário em **todos** os links abaixo (use Ctrl+F / Cmd+F).
+Name=Stephanny Araújo
+Occupation=Computer Science Student
+Current_Semester=04
+Main_Focus=Data Analytics
+Secondary_Focus=Data Science
 
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=[MEU_USUARIO_GITHUB]&show_icons=true&title_color=0B2A5B&icon_color=3B7DDD&text_color=1B3A7A&bg_color=30,EAF1FB,A9C4EB&border_color=5B8DEF&count_private=true" alt="GitHub Stats"/>
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=[MEU_USUARIO_GITHUB]&layout=compact&title_color=0B2A5B&text_color=1B3A7A&bg_color=30,EAF1FB,A9C4EB&border_color=5B8DEF" alt="Top Languages"/>
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=[MEU_USUARIO_GITHUB]&background=30,EAF1FB,A9C4EB&border=5B8DEF&stroke=8FB3E8&ring=3B7DDD&fire=3B7DDD&currStreakNum=0B2A5B&sideNums=0B2A5B&currStreakLabel=1B3A7A&sideLabels=1B3A7A&dates=3B5B9A" alt="GitHub Streak"/>
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:EAF1FB,50:5B8DEF,100:EAF1FB&height=4" width="100%" alt="divider"/>
-
-## <a id="contact"></a><img src="https://api.iconify.design/pixelarticons/user.svg?color=%233B7DDD" width="28" height="28" align="absmiddle" alt=""/> Messenger — Connect
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/[SEU_LINKEDIN]">
-  <img src="https://img.shields.io/badge/LINKEDIN-3B7DDD?style=for-the-badge&logo=linkedin&logoColor=FFFFFF&labelColor=1B3A7A" alt="LinkedIn"/>
-</a>
-<a href="[LINK_DO_PORTFOLIO_OU_DASHBOARD]">
-  <img src="https://img.shields.io/badge/PORTFÓLIO-5B8DEF?style=for-the-badge&logo=googlechrome&logoColor=FFFFFF&labelColor=1B3A7A" alt="Portfólio"/>
-</a>
-<a href="mailto:[SEU_EMAIL]">
-  <img src="https://img.shields.io/badge/E--MAIL-8FB3E8?style=for-the-badge&logo=gmail&logoColor=0B2A5B&labelColor=1B3A7A" alt="E-mail"/>
-</a>
-
-<br/><br/>
-
-```text
-> Obrigada pela visita!
-> Aberta a colaborações, feedbacks e oportunidades em dados.
-> C:\Users\Stephanny\Data_Journey> _
+System_Status=Active
+Mode=Continuous Learning
 ```
 
+</td>
+<td width="50%" valign="top">
+
+###  SYSTEM DESCRIPTION
+
+```ini
+[ABOUT_SYSTEM]
+
+> Exploring the Data Universe
+> Transforming raw data into insights
+> Solving real-world data problems
+> Developing independent projects
+> Building analytical solutions
+
+Current_Mode=Data Driven
+```
+
+</td>
+</tr>
+</table>
+
+<br>
+
+Sou graduanda em **Ciência da Computação**, atualmente finalizando o 4º semestre, com foco em Análise de Dados e Ciência de Dados.
+
+Minha experiência envolve lidar com problemas e demandas reais de dados no ambiente de trabalho, além de desenvolver projetos próprios para aprofundar meus conhecimentos técnicos.
+
+Gosto de transformar dados em informações estratégicas, explorar padrões, automatizar processos e construir soluções que contribuam para a tomada de decisões.
+
+**My current mission:** transformar dados em conhecimento e conhecimento em soluções.
+
+---
+
+<!-- ===================== TECH STACK ======================== -->
+
+<div align="center">
+
+## ░▒▓ INSTALLED DATA MODULES ▓▒░
+### TECH_STACK.exe
+
+`[ LOADING TECHNICAL RESOURCES... ]`
+
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B2A5B,50:3B7DDD,100:A9C4EB&height=120&section=footer" width="100%" alt="footer"/>
+### 💠 CORE DATA & BUSINESS INTELLIGENCE
+
+<sub>ADVANCED PROFICIENCY</sub>
+
+<p>
+<img src="https://img.shields.io/badge/EXCEL-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
+<img src="https://img.shields.io/badge/POWER_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=222222" />
+<img src="https://img.shields.io/badge/POWER_QUERY-00A9D6?style=for-the-badge&logo=microsoftpowerbi&logoColor=white" />
+</p>
+
+### 💻 PROGRAMMING & QUERYING
+
+<sub>INTERMEDIATE TO ADVANCED</sub>
+
+<p>
+<img src="https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
+</p>
+
+###  WEB & DATA FORMATS
+
+<sub>ADDITIONAL KNOWLEDGE</sub>
+
+<p>
+<img src="https://img.shields.io/badge/JSON-111111?style=for-the-badge&logo=json&logoColor=00F0FF" />
+<img src="https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=for-the-badge&logo=javascript&logoColor=222222" />
+</p>
+
+---
+
+<!-- ===================== PROJECTS ========================== -->
+
+<div align="center">
+
+## ░▒▓ FEATURED DATA MODULES ▓▒░
+### PROJECTS.exe
+
+`[ ACCESSING PROJECT DATABASE... ]`
+
+</div>
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+
+<div align="center">
+
+###  POWER BI MODULE
+
+<img src="https://img.shields.io/badge/BI_MODULE-00A9D6?style=for-the-badge&logo=powerbi&logoColor=white" />
+
+</div>
+
+**Project:** [NOME_DO_PROJETO]
+
+**Business Problem:**  
+[Descreva o problema de negócio que o dashboard busca solucionar.]
+
+**Solution:**  
+[Explique como os dados foram tratados e transformados em indicadores.]
+
+**Tools:** Power BI, Power Query, Excel.
+
+**Repository:** [LINK_DO_REPO](LINK_DO_REPO)
+
+</td>
+<td width="50%" valign="top">
+
+<div align="center">
+
+###  PYTHON MODULE
+
+<img src="https://img.shields.io/badge/DATA_ANALYSIS-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+
+</div>
+
+**Project:** [NOME_DO_PROJETO]
+
+**Business Problem:**  
+[Descreva o problema ou pergunta investigada.]
+
+**Solution:**  
+[Explique a análise, manipulação e interpretação dos dados.]
+
+**Tools:** Python, Pandas, NumPy.
+
+**Repository:** [LINK_DO_REPO](LINK_DO_REPO)
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<div align="center">
+
+###  SQL MODULE
+
+<img src="https://img.shields.io/badge/DATABASE_MODULE-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
+
+</div>
+
+**Project:** [NOME_DO_PROJETO]
+
+**Business Problem:**  
+[Descreva a necessidade de extração ou consulta dos dados.]
+
+**Solution:**  
+[Explique as consultas, relacionamentos e análises realizadas.]
+
+**Tools:** SQL, Database, Data Modeling.
+
+**Repository:** [LINK_DO_REPO](LINK_DO_REPO)
+
+</td>
+<td width="50%" valign="top">
+
+<div align="center">
+
+###  ADDITIONAL MODULE
+
+<img src="https://img.shields.io/badge/EXPLORATORY_MODULE-B026FF?style=for-the-badge&logo=github&logoColor=white" />
+
+</div>
+
+**Project:** [NOME_DO_PROJETO]
+
+**Objective:**  
+[Descreva o objetivo do projeto.]
+
+**Solution:**  
+[Descreva a solução desenvolvida e os resultados.]
+
+**Tools:** [FERRAMENTAS UTILIZADAS]
+
+**Repository:** [LINK_DO_REPO](LINK_DO_REPO)
+
+</td>
+</tr>
+</table>
+
+---
+
+<!-- ===================== GITHUB METRICS =================== -->
+
+<div align="center">
+
+## ░▒▓ SYSTEM PERFORMANCE ▓▒░
+### GITHUB_METRICS.exe
+
+`[ GENERATING USER STATISTICS... ]`
+
+<br>
+
+<img height="165em" src="https://github-readme-stats.vercel.app/api?username=MEU_USUARIO_GITHUB&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0A192F&title_color=00F0FF&icon_color=00FF66&text_color=D8EAF5" />
+
+<img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MEU_USUARIO_GITHUB&layout=compact&theme=tokyonight&hide_border=true&bg_color=0A192F&title_color=00F0FF&text_color=D8EAF5" />
+
+<br><br>
+
+<img width="80%" src="https://streak-stats.demolab.com?user=MEU_USUARIO_GITHUB&theme=tokyonight&hide_border=true&background=0A192F&ring=00F0FF&fire=00FF66&currStreakLabel=00F0FF&sideLabels=D8EAF5&dates=8BA9C5" />
+
+</div>
+
+---
+
+<!-- ===================== CONNECT ============================ -->
+
+<div align="center">
+
+## ░▒▓ NETWORK CONNECTIONS ▓▒░
+### CONNECT.exe
+
+`[ ESTABLISHING CONNECTION... ]`
+
+<br>
+
+<a href="https://www.linkedin.com/in/SEU_LINKEDIN/">
+<img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<a href="LINK_DO_SEU_PORTFOLIO">
+<img src="https://img.shields.io/badge/PORTFOLIO-ACCESS-00A9D6?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</a>
+
+<a href="mailto:SEU_EMAIL">
+<img src="https://img.shields.io/badge/EMAIL-SEND-00FF66?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+<br><br>
+
+<img src="https://img.shields.io/badge/OPEN_TO-NEW_OPPORTUNITIES-B026FF?style=for-the-badge&logo=github&logoColor=white" />
+
+<br><br>
+
+</div>
+
+---
+
+<!-- ===================== FOOTER ============================ -->
+
+<div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00A9D6,50:123B65,100:0A192F&height=110&section=footer" />
+
+<sub>
+
+`SYSTEM MESSAGE:`
+
+**Thanks for accessing my Data Universe!**
+
+`[ END OF SESSION — SEE YOU IN THE NEXT COMMIT ]`
+
+</sub>
+
+<img src="https://komarev.com/ghpvc/?username=MEU_USUARIO_GITHUB&label=PROFILE+VISITORS&color=00A9D6&style=flat-square" />
+
+</div>
+
+<!-- ========================================================= -->
+<!-- END OF STEPHANNY ARAUJO DATA SYSTEM                       -->
+<!-- ========================================================= -->
+
