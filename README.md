@@ -1,143 +1,123 @@
-
-<!-- ========================================================= -->
-<!-- STEPHANNY ARAUJO | Y2K CYBER-RETRO DATA PROFILE            -->
-<!-- README PROFILE - GITHUB                                   -->
-<!-- ========================================================= -->
-
-<!-- ===================== HERO SECTION ====================== -->
+```markdown
+<!-- ====================================================== -->
+<!-- STEPHANNY ARAUJO | Y2K AQUA DATA PROFILE               -->
+<!-- ====================================================== -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:0A192F,35:123B65,70:00A9D6,100:B8E8F5&text=STEPHANNY%20ARAUJO&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=DATA%20ANALYTICS%20%7C%20DATA%20SCIENCE&descSize=15&descAlignY=60&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&height=190&color=gradient&customColorList=6,18,20,24,30&text=STEPHANNY%20ARAUJO&fontSize=42&fontColor=1B3A7A&fontAlignY=40&desc=DATA%20ANALYTICS%20%7C%20DATA%20SCIENCE&descSize=16&descColor=1B3A7A&descAlignY=65&animation=fadeIn" />
 
 <br>
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=500&size=15&duration=3000&pause=1000&color=00F0FF&center=true&vCenter=true&width=650&lines=Initializing+Stephanny_Araujo_Data_System.exe...;Loading+Data+Analytics+Modules...;Connecting+to+the+Data+Universe...;System+Ready.+Welcome+to+my+Profile!" />
-
-<br>
-
-<img src="https://img.shields.io/badge/SYSTEM-ONLINE-00FF66?style=for-the-badge&logo=windows&logoColor=white" />
-<img src="https://img.shields.io/badge/PROFILE-DATA_ANALYST-00A9D6?style=for-the-badge&logo=databricks&logoColor=white" />
-<img src="https://img.shields.io/badge/STATUS-LEARNING-8B7BFF?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=3000&pause=1000&color=3B7DDD&center=true&vCenter=true&width=650&lines=Initializing+Stephanny_Data_System...;Loading+Analytical+Modules...;Exploring+the+Data+Universe...;System+Ready.+Welcome!" />
 
 <br><br>
 
-`[ C:\STEPHANNY\DATA_SYSTEM > ACCESS GRANTED ]`
+<img src="https://img.shields.io/badge/STATUS-ONLINE-3B7DDD?style=for-the-badge&logo=windows&logoColor=white" />
+<img src="https://img.shields.io/badge/FOCUS-DATA_ANALYTICS-5B8DEF?style=for-the-badge&logo=googleanalytics&logoColor=white" />
+<img src="https://img.shields.io/badge/EDUCATION-COMPUTER_SCIENCE-1B3A7A?style=for-the-badge&logo=github&logoColor=white" />
+
+<br><br>
+
+**Welcome to my digital workspace!**
+
+*Turning data into insights, one project at a time.*
 
 </div>
 
 ---
 
-<!-- ===================== SYSTEM SPECS ====================== -->
+<!-- ================= ABOUT ME ========================== -->
 
 <div align="center">
 
-## ░▒▓ SYSTEM SPECIFICATIONS ▓▒░
-### ABOUT_ME.exe
+## ✦ ABOUT ME ✦
+
+`USER_PROFILE / SYSTEM INFORMATION`
 
 </div>
 
-<table align="center" width="100%">
+<table width="100%">
 <tr>
-<td width="50%" valign="top">
+<td width="35%" align="center" valign="middle">
 
-###  USER INFORMATION
+<img src="https://img.shields.io/badge/USER-STEPHANNY_A-3B7DDD?style=for-the-badge&logo=windows&logoColor=white" />
 
-```ini
-[USER_PROFILE]
+<br><br>
 
-Name=Stephanny Araújo
-Occupation=Computer Science Student
-Current_Semester=04
-Main_Focus=Data Analytics
-Secondary_Focus=Data Science
+<img src="https://img.shields.io/badge/COMPUTER_SCIENCE-04TH_SEMESTER-A9C4EB?style=flat-square&labelColor=1B3A7A&color=EAF1FB" />
 
-System_Status=Active
-Mode=Continuous Learning
-```
+<br><br>
+
+<img src="https://img.shields.io/badge/FOCUS-DATA-5B8DEF?style=flat-square&labelColor=1B3A7A&color=EAF1FB" />
 
 </td>
-<td width="50%" valign="top">
 
-###  SYSTEM DESCRIPTION
+<td width="65%" valign="middle">
 
-```ini
-[ABOUT_SYSTEM]
+Olá! Sou **Stephanny Araújo**, graduanda em Ciência da Computação, atualmente finalizando o 4º semestre.
 
-> Exploring the Data Universe
-> Transforming raw data into insights
-> Solving real-world data problems
-> Developing independent projects
-> Building analytical solutions
+Tenho interesse em **Análise de Dados e Ciência de Dados**, áreas nas quais busco desenvolver soluções que transformem informações em conhecimento estratégico.
 
-Current_Mode=Data Driven
-```
+Atualmente, trabalho com demandas e problemas reais envolvendo dados no ambiente profissional, além de desenvolver projetos independentes para aprimorar minhas habilidades.
+
+Meu objetivo é continuar evoluindo tecnicamente, aprofundando meus conhecimentos e construindo soluções orientadas por dados.
 
 </td>
 </tr>
 </table>
 
-<br>
-
-Sou graduanda em **Ciência da Computação**, atualmente finalizando o 4º semestre, com foco em Análise de Dados e Ciência de Dados.
-
-Minha experiência envolve lidar com problemas e demandas reais de dados no ambiente de trabalho, além de desenvolver projetos próprios para aprofundar meus conhecimentos técnicos.
-
-Gosto de transformar dados em informações estratégicas, explorar padrões, automatizar processos e construir soluções que contribuam para a tomada de decisões.
-
-**My current mission:** transformar dados em conhecimento e conhecimento em soluções.
-
 ---
 
-<!-- ===================== TECH STACK ======================== -->
+<!-- ================= KNOWLEDGE ========================== -->
 
 <div align="center">
 
-## ░▒▓ INSTALLED DATA MODULES ▓▒░
-### TECH_STACK.exe
+## ✦ KNOWLEDGE CENTER ✦
 
-`[ LOADING TECHNICAL RESOURCES... ]`
+`TECHNICAL RESOURCES / INSTALLED MODULES`
 
 </div>
 
-### 💠 CORE DATA & BUSINESS INTELLIGENCE
+### 01. Data Analytics & Business Intelligence
 
-<sub>ADVANCED PROFICIENCY</sub>
+<img src="https://img.shields.io/badge/ADVANCED-3B7DDD?style=flat-square" />
 
 <p>
 <img src="https://img.shields.io/badge/EXCEL-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
-<img src="https://img.shields.io/badge/POWER_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=222222" />
-<img src="https://img.shields.io/badge/POWER_QUERY-00A9D6?style=for-the-badge&logo=microsoftpowerbi&logoColor=white" />
+<img src="https://img.shields.io/badge/POWER_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=1B3A7A" />
+<img src="https://img.shields.io/badge/POWER_QUERY-3B7DDD?style=for-the-badge&logo=microsoftpowerbi&logoColor=white" />
 </p>
 
-### 💻 PROGRAMMING & QUERYING
+### 02. Programming & Database
 
-<sub>INTERMEDIATE TO ADVANCED</sub>
+<img src="https://img.shields.io/badge/INTERMEDIATE_TO_ADVANCED-5B8DEF?style=flat-square" />
 
 <p>
 <img src="https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white" />
 <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
 </p>
 
-###  WEB & DATA FORMATS
+### 03. Web & Data Formats
 
-<sub>ADDITIONAL KNOWLEDGE</sub>
+<img src="https://img.shields.io/badge/ADDITIONAL_KNOWLEDGE-A9C4EB?style=flat-square&labelColor=1B3A7A" />
 
 <p>
-<img src="https://img.shields.io/badge/JSON-111111?style=for-the-badge&logo=json&logoColor=00F0FF" />
-<img src="https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=for-the-badge&logo=javascript&logoColor=222222" />
+<img src="https://img.shields.io/badge/JSON-1B3A7A?style=for-the-badge&logo=json&logoColor=white" />
+<img src="https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=for-the-badge&logo=javascript&logoColor=323330" />
 </p>
 
 ---
 
-<!-- ===================== PROJECTS ========================== -->
+<!-- ================= PROJECTS =========================== -->
 
 <div align="center">
 
-## ░▒▓ FEATURED DATA MODULES ▓▒░
-### PROJECTS.exe
+## ✦ FEATURED PROJECTS ✦
 
-`[ ACCESSING PROJECT DATABASE... ]`
+`PROJECT LIBRARY / DATA SOLUTIONS`
+
+*Exploring problems. Building solutions. Creating insights.*
 
 </div>
 
@@ -147,46 +127,59 @@ Gosto de transformar dados em informações estratégicas, explorar padrões, au
 
 <div align="center">
 
-###  POWER BI MODULE
+<img src="https://img.shields.io/badge/01-POWER_BI-3B7DDD?style=for-the-badge&logo=powerbi&logoColor=white" />
 
-<img src="https://img.shields.io/badge/BI_MODULE-00A9D6?style=for-the-badge&logo=powerbi&logoColor=white" />
+### Business Intelligence
 
 </div>
 
-**Project:** [NOME_DO_PROJETO]
+**PROJECT_NAME**
 
-**Business Problem:**  
-[Descreva o problema de negócio que o dashboard busca solucionar.]
+> [Insira aqui o problema de negócio que o projeto busca resolver.]
 
 **Solution:**  
-[Explique como os dados foram tratados e transformados em indicadores.]
+[Descreva o dashboard, os indicadores e os resultados.]
 
-**Tools:** Power BI, Power Query, Excel.
+**Technologies:**
+- Power BI
+- Power Query
+- Excel
 
-**Repository:** [LINK_DO_REPO](LINK_DO_REPO)
+<div align="center">
+
+[ VIEW PROJECT ↗ ](LINK_DO_REPO)
+
+</div>
 
 </td>
+
 <td width="50%" valign="top">
 
 <div align="center">
 
-###  PYTHON MODULE
+<img src="https://img.shields.io/badge/02-PYTHON-5B8DEF?style=for-the-badge&logo=python&logoColor=white" />
 
-<img src="https://img.shields.io/badge/DATA_ANALYSIS-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+### Data Analysis
 
 </div>
 
-**Project:** [NOME_DO_PROJETO]
+**PROJECT_NAME**
 
-**Business Problem:**  
-[Descreva o problema ou pergunta investigada.]
+> [Insira aqui a pergunta ou problema investigado.]
 
 **Solution:**  
-[Explique a análise, manipulação e interpretação dos dados.]
+[Descreva o processo de análise e os principais insights.]
 
-**Tools:** Python, Pandas, NumPy.
+**Technologies:**
+- Python
+- Data Manipulation
+- Data Analysis
 
-**Repository:** [LINK_DO_REPO](LINK_DO_REPO)
+<div align="center">
+
+[ VIEW PROJECT ↗ ](LINK_DO_REPO)
+
+</div>
 
 </td>
 </tr>
@@ -196,46 +189,58 @@ Gosto de transformar dados em informações estratégicas, explorar padrões, au
 
 <div align="center">
 
-###  SQL MODULE
+<img src="https://img.shields.io/badge/03-SQL-1B3A7A?style=for-the-badge&logo=postgresql&logoColor=white" />
 
-<img src="https://img.shields.io/badge/DATABASE_MODULE-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
+### Database Solutions
 
 </div>
 
-**Project:** [NOME_DO_PROJETO]
+**PROJECT_NAME**
 
-**Business Problem:**  
-[Descreva a necessidade de extração ou consulta dos dados.]
+> [Descreva a necessidade de consulta, extração ou organização dos dados.]
 
 **Solution:**  
-[Explique as consultas, relacionamentos e análises realizadas.]
+[Descreva as consultas, relacionamentos e resultados.]
 
-**Tools:** SQL, Database, Data Modeling.
+**Technologies:**
+- SQL
+- Data Extraction
+- Data Modeling
 
-**Repository:** [LINK_DO_REPO](LINK_DO_REPO)
+<div align="center">
+
+[ VIEW PROJECT ↗ ](LINK_DO_REPO)
+
+</div>
 
 </td>
+
 <td width="50%" valign="top">
 
 <div align="center">
 
-###  ADDITIONAL MODULE
+<img src="https://img.shields.io/badge/04-EXTRA_MODULE-A9C4EB?style=for-the-badge&logo=github&logoColor=1B3A7A" />
 
-<img src="https://img.shields.io/badge/EXPLORATORY_MODULE-B026FF?style=for-the-badge&logo=github&logoColor=white" />
+### Other Projects
 
 </div>
 
-**Project:** [NOME_DO_PROJETO]
+**PROJECT_NAME**
 
-**Objective:**  
-[Descreva o objetivo do projeto.]
+> [Descreva o objetivo do projeto.]
 
 **Solution:**  
-[Descreva a solução desenvolvida e os resultados.]
+[Explique a solução desenvolvida.]
 
-**Tools:** [FERRAMENTAS UTILIZADAS]
+**Technologies:**
+- [TECHNOLOGY_01]
+- [TECHNOLOGY_02]
 
-**Repository:** [LINK_DO_REPO](LINK_DO_REPO)
+<div align="center">
+
+[ VIEW PROJECT ↗ ](LINK_DO_REPO)
+
+</div>
 
 </td>
 </tr>
@@ -243,83 +248,73 @@ Gosto de transformar dados em informações estratégicas, explorar padrões, au
 
 ---
 
-<!-- ===================== GITHUB METRICS =================== -->
+<!-- ================= GITHUB STATS ====================== -->
 
 <div align="center">
 
-## ░▒▓ SYSTEM PERFORMANCE ▓▒░
-### GITHUB_METRICS.exe
+## ✦ GITHUB ANALYTICS ✦
 
-`[ GENERATING USER STATISTICS... ]`
+`SYSTEM PERFORMANCE / USER METRICS`
 
 <br>
 
-<img height="165em" src="https://github-readme-stats.vercel.app/api?username=MEU_USUARIO_GITHUB&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0A192F&title_color=00F0FF&icon_color=00FF66&text_color=D8EAF5" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=MEU_USUARIO_GITHUB&show_icons=true&hide_border=true&bg_color=EAF1FB&title_color=1B3A7A&text_color=0B2A5B&icon_color=3B7DDD&include_all_commits=true&count_private=true" />
 
-<img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MEU_USUARIO_GITHUB&layout=compact&theme=tokyonight&hide_border=true&bg_color=0A192F&title_color=00F0FF&text_color=D8EAF5" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MEU_USUARIO_GITHUB&layout=compact&hide_border=true&bg_color=EAF1FB&title_color=1B3A7A&text_color=0B2A5B" />
 
 <br><br>
 
-<img width="80%" src="https://streak-stats.demolab.com?user=MEU_USUARIO_GITHUB&theme=tokyonight&hide_border=true&background=0A192F&ring=00F0FF&fire=00FF66&currStreakLabel=00F0FF&sideLabels=D8EAF5&dates=8BA9C5" />
+<img width="75%" src="https://streak-stats.demolab.com?user=MEU_USUARIO_GITHUB&hide_border=true&background=EAF1FB&ring=3B7DDD&fire=5B8DEF&currStreakLabel=1B3A7A&sideLabels=1B3A7A&currStreakNum=0B2A5B&sideNums=0B2A5B&dates=5B8DEF" />
 
 </div>
 
 ---
 
-<!-- ===================== CONNECT ============================ -->
+<!-- ================= CONTACT =========================== -->
 
 <div align="center">
 
-## ░▒▓ NETWORK CONNECTIONS ▓▒░
-### CONNECT.exe
+## ✦ NETWORK CENTER ✦
 
-`[ ESTABLISHING CONNECTION... ]`
+`CONNECT / ESTABLISH CONNECTION`
 
 <br>
 
 <a href="https://www.linkedin.com/in/SEU_LINKEDIN/">
-<img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+<img src="https://img.shields.io/badge/LINKEDIN-3B7DDD?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
-<a href="LINK_DO_SEU_PORTFOLIO">
-<img src="https://img.shields.io/badge/PORTFOLIO-ACCESS-00A9D6?style=for-the-badge&logo=googlechrome&logoColor=white" />
+<a href="LINK_DO_PORTFOLIO">
+<img src="https://img.shields.io/badge/PORTFOLIO-5B8DEF?style=for-the-badge&logo=googlechrome&logoColor=white" />
 </a>
 
 <a href="mailto:SEU_EMAIL">
-<img src="https://img.shields.io/badge/EMAIL-SEND-00FF66?style=for-the-badge&logo=gmail&logoColor=white" />
+<img src="https://img.shields.io/badge/EMAIL-1B3A7A?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
 <br><br>
 
-<img src="https://img.shields.io/badge/OPEN_TO-NEW_OPPORTUNITIES-B026FF?style=for-the-badge&logo=github&logoColor=white" />
-
-<br><br>
+<img src="https://img.shields.io/badge/OPEN_TO-NEW_OPPORTUNITIES-A9C4EB?style=for-the-badge&labelColor=1B3A7A" />
 
 </div>
 
 ---
 
-<!-- ===================== FOOTER ============================ -->
+<!-- ================= FOOTER ============================ -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00A9D6,50:123B65,100:0A192F&height=110&section=footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,18,20,24,30&height=120&section=footer" />
 
-<sub>
+**Thanks for visiting my profile!**
 
-`SYSTEM MESSAGE:`
+*Every dataset has a story. Let's discover it.*
 
-**Thanks for accessing my Data Universe!**
-
-`[ END OF SESSION — SEE YOU IN THE NEXT COMMIT ]`
-
-</sub>
-
-<img src="https://komarev.com/ghpvc/?username=MEU_USUARIO_GITHUB&label=PROFILE+VISITORS&color=00A9D6&style=flat-square" />
+<img src="https://komarev.com/ghpvc/?username=MEU_USUARIO_GITHUB&label=PROFILE+VISITS&color=3B7DDD&style=flat-square" />
 
 </div>
 
-<!-- ========================================================= -->
-<!-- END OF STEPHANNY ARAUJO DATA SYSTEM                       -->
-<!-- ========================================================= -->
-
+<!-- ====================================================== -->
+<!-- END OF STEPHANNY DATA PROFILE                          -->
+<!-- ====================================================== -->
+```
